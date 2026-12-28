@@ -14,7 +14,7 @@
   "devDependencies": {
     "@rollup/plugin-commonjs": "29.1.0",
     "@rollup/plugin-node-resolve": "16.1.0",
-    "@rollup/plugin-typescript": "11.1.6",
+    "@rollup/plugin-typescript": "12.4.0",
     "rollup-plugin-scss": "4.0.0",
     "@types/magicmirror-module": "2.16.5",
     "rollup": "4.70.0",
